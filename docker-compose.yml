@@ -1,0 +1,15 @@
+services:
+  server:
+    build: ./server
+    restart: unless-stopped
+    environment:
+      ORIGIN: ${ORIGIN}
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports: ["80:80", "443:443"]
+    environment:
+      DOMAIN: ${DOMAIN}
+    volumes: ["./Caddyfile:/etc/caddy/Caddyfile", "caddy_data:/data"]
+volumes:
+  caddy_data:

@@ -1,0 +1,13 @@
+@import "tailwindcss";
+body{background:radial-gradient(ellipse at 50% 120%,#7c2d12 0,#1c0a05 45%,#0a0503 100%) fixed;color:#fde7d0;min-height:100dvh;font-family:Georgia,"Times New Roman",serif}
+h1,.btn,b{font-family:"Trebuchet MS",system-ui,sans-serif}
+.ember{position:fixed;bottom:-10px;width:6px;height:6px;border-radius:50%;background:#fb923c;filter:blur(1px);animation:rise linear infinite;opacity:0;pointer-events:none}
+@keyframes rise{0%{transform:translateY(0) scale(1);opacity:0}15%{opacity:.9}100%{transform:translateY(-100dvh) translateX(30px) scale(.2);opacity:0}}
+.flame{animation:flick 1.6s ease-in-out infinite;transform-origin:50% 90%}
+@keyframes flick{0%,100%{transform:scale(1,1) rotate(-1deg)}50%{transform:scale(1.05,1.1) rotate(1.5deg)}}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(251,146,60,.25);border-radius:1.25rem;backdrop-filter:blur(8px)}
+.btn{background:linear-gradient(135deg,#f97316,#dc2626);color:#fff;font-weight:700;padding:.85rem 1.25rem;border-radius:1rem;width:100%;box-shadow:0 6px 24px #f9731655;transition:transform .1s}
+.btn:active{transform:scale(.97)}.btn:disabled{opacity:.4}
+.input{background:#0006;border:1px solid #fb923c55;border-radius:1rem;padding:.8rem 1rem;width:100%;color:inherit;outline:none}
+.input:focus{border-color:#fb923c}
+@media (prefers-reduced-motion:reduce){.ember,.flame{animation:none}}
